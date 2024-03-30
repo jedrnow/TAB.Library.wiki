@@ -1,0 +1,2 @@
+* [Jak zacząć pracę nad issue?](https://github.com/jedrnow/TAB.Library/wiki/Jak-zacz%C4%85%C4%87-prac%C4%99-nad-issue%3F)
+* [Skończyłem pracę nad issue, co dalej?](https://github.com/jedrnow/TAB.Library/wiki/Sko%C5%84czy%C5%82em-prac%C4%99-nad-issue,-co-dalej%3F)
